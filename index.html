@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 38 | Currency Converter</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>💱 Currency Converter</h1>
+
+    <div class="row">
+      <input type="number" id="amount" value="1" min="0" />
+      <select id="from"></select>
+    </div>
+
+    <button id="swap">↔️</button>
+
+    <div class="row">
+      <input type="text" id="result" readonly />
+      <select id="to"></select>
+    </div>
+
+    <p id="status" class="status"></p>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
